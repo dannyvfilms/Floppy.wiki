@@ -69,6 +69,40 @@ Movies are play-based media. Each time you mark a movie as watched, Yamtrack rec
 - If a movie appears without history after import, refresh History or confirm background tasks are running.
 - Missing posters/metadata can be re-fetched via Sync Metadata on the detail page.
 
+# TV Shows
+
+TV shows are episode-based media. Tracking is centered on episodes and seasons, with show-level progress derived from completed episodes.
+
+**Provider and IDs**
+- **Primary provider:** TMDB.
+- Shows, seasons, and episodes are keyed off TMDB IDs; seasons are nested under their parent show.
+
+**Tracking model**
+- Episodes are the unit of progress; marking an episode watched creates History entries.
+- Show-level status reflects your overall progress (Planning, In progress, Completed, Paused, Dropped).
+- Season pages are grouped episode views for a specific season.
+
+**History behavior**
+- Each completed episode generates a History entry.
+- History filters can target a full show or a specific season.
+
+**Details page behavior**
+- Show pages list seasons; season pages list episodes with per-episode tracking.
+- The History button opens a filtered History view for the show or season.
+- Collection metadata can include season/episode collected counts and per-episode resolution when sourced from Plex/Jellyfin/Emby.
+
+**Sorting and lists**
+- TV lists support a **Time Left** sort that uses episode runtimes (when available).
+- Time Left groups active in-progress shows first, then completed and dropped shows.
+
+**Imports and integrations**
+- Imports can mark episodes as watched and set show status.
+- Plex can supply play history and collection metadata when connected.
+
+**Common notes**
+- If a show looks “caught up,” it can still be In Progress with zero episodes left.
+- If time-left values look off, check episode runtimes and refresh metadata.
+
 # Next up: per-type details
 
 Each media type will get its own section (or dedicated page) with:
