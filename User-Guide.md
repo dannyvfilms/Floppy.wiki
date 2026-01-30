@@ -1,6 +1,4 @@
-# User Guide
-
-## Using Yamtrack (Overview)
+# Using Yamtrack (Overview)
 
 Yamtrack is built around a simple loop: track items as you watch, read, or play them, and Yamtrack turns that activity into [History](User-Guide#history) and [Statistics](User-Guide#statistics). Imports and webhooks can automate most of this, while [Preferences](User-Guide#preferences) and Collection let you shape how everything is displayed.
 
@@ -38,7 +36,7 @@ Yamtrack is built around a simple loop: track items as you watch, read, or play 
 
 
 
-## Search and Add
+# Search and Add
 
 Yamtrack's search lives in the top bar and is the fastest way to add items. It respects your enabled media types, supports multiple sources per type, and includes a barcode scan flow for books.
 
@@ -86,7 +84,7 @@ Tips for better scans:
 
 
 
-## Home and Media Lists
+# Home and Media Lists
 
 This page explains how the Home view and per‑media list pages behave: sorting, direction toggles, filters, and special handling for music and podcasts. For layout and display settings, see [Preferences](User-Guide#preferences).
 
@@ -148,7 +146,7 @@ Sorting still works (Title, Rating, Start Date), but some item‑level filters (
 
 
 
-## Media Details and Tracking
+# Media Details and Tracking
 
 The media detail page is the control center for an item: it shows provider metadata, your tracking status, and your activity history. Most media types share the same structure, with extra behaviors for music and podcasts.
 
@@ -183,7 +181,7 @@ The media detail page is the control center for an item: it shows provider metad
 
 
 
-## History
+# History
 
 History is the timeline of your activity across media types. It pulls in manual tracking, imports, and webhook plays, then groups everything by day for fast browsing.
 
@@ -244,7 +242,7 @@ You can also override the style for a specific History view using `logging_style
 
 
 
-## Statistics
+# Statistics
 
 The Statistics page is a high-level view of your media activity. It aggregates plays and progress across your library, then groups the results into charts and top lists. It is cache-backed for speed.
 
@@ -307,7 +305,7 @@ Statistics are aggregated and cached, so they can look different from a raw Hist
 
 
 
-## Preferences
+# Preferences
 
 Preferences control display formats, history behavior, and a few home‑page and mobile UX options. Most settings live in **Settings → Preferences**. A few UI controls (like the touch hover overlay) live in **Settings → Sidebar**.
 

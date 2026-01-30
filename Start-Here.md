@@ -1,6 +1,4 @@
-# Start Here
-
-## Getting Started
+# Getting Started
 
 This guide focuses on the recommended path: Docker Compose with the prebuilt release image.
 
@@ -54,7 +52,7 @@ See the AGENTS.md Quickstart or README for the full local dev flow.
 If you are moving from `dev` to `release`, follow the Upgrade Guide:
 - [Upgrade Guide (dev to release)](Start-Here#upgrade-guide-dev-to-release)
 
-## Upgrade Guide (dev to release)
+# Upgrade Guide (dev to release)
 
 This guide covers the fork upgrade path from upstream `dev` into `release`.
 
