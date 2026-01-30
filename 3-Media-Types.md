@@ -350,7 +350,7 @@ Podcasts use a **Show → Episode** hierarchy. Plays are tracked per episode and
 
 **Imports and integrations**
 - Pocket Casts imports can bring in playback history.
-- Plex webhooks can scrobble podcast episodes when Plex classifies them as episodes (not user-configurable).
+- Plex webhooks do **not** map to the Podcast media type. Plex only classifies webhooks as Episode/Movie/Track, which Yamtrack treats as TV/Movie/Music. Use Pocket Casts for podcast history.
 
 **Common notes**
 - If episode metadata is missing, try re-syncing the show or rely on RSS fallback.
