@@ -114,7 +114,7 @@ Here's the updated section to add to your wiki:
 | ```REQUESTS_CA_BUNDLE```           | Path to a custom CA certificate bundle file for SSL verification. Useful for self-hosted authentication providers with self-signed certificates (e.g., ```/etc/ssl/certs/ca-certificates.crt```). This requires the CA certificate to be present in the host's CA bundle.|
 
 ## See also
-- [Getting Started](1-Start-Here#getting-started)
+- [Getting Started](1.-Start-Here#getting-started)
 - [Admin Page](Admin-Page)
 - [Media Import Configuration](Media-Import-Configuration)
 - [Social Authentication in Yamtrack](Social-Authentication-in-Yamtrack)
