@@ -2,7 +2,7 @@ YamTrack supports a variety of authentication methods through [django-allauth](h
 
 ## Getting Started
 
-Social authentication in YamTrack is configured through environment variables. You'll need to:
+Social authentication in YamTrack is configured through environment variables (see [Environment Variables](Environment-Variables)). You'll need to:
 
 1. Enable the social providers you want to use
 2. Configure the provider-specific settings
@@ -98,3 +98,7 @@ To prevent new users from registering (useful for private instances):
 ```
 REGISTRATION=False
 ```
+
+## See also
+- [Environment Variables](Environment-Variables)
+- [Getting Started](Getting-Started)

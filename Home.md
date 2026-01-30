@@ -1,6 +1,6 @@
 # Yamtrack Wiki (Release Fork)
 
-Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts. This fork focuses on daily usability: faster navigation on large libraries, a stronger mobile experience, richer stats/history views, and more integrations for imports and playback tracking.
+Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts. This fork focuses on daily usability: faster navigation on large libraries, a stronger mobile experience, richer [History](History) and [Statistics](Statistics) views, and more integrations for imports and playback tracking.
 
 ## What's new in this release
 - Music and podcast tracking with dedicated detail pages, stats, and import/scrobble pipelines.
@@ -16,6 +16,8 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - [Import Overview](Media-Import-Overview)
 - [History](History)
 - [Statistics](Statistics)
+- [Home and Media Lists](Home-and-Media-Lists)
+- [Media Details and Tracking](Media-Details-and-Tracking)
 - [Collection](Collection)
 - [Troubleshooting](Troubleshooting)
 

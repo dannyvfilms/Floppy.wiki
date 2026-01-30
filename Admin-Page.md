@@ -3,7 +3,7 @@ To access the admin page of the application, follow these steps:
 ## Enabling the Admin Interface
 
 1. **Set Environment Variable**: 
-   You need to enable the admin interface by setting the environment variable ```ADMIN_ENABLED``` to ```True```. This can be done in your environment configuration file (e.g., ```.env``` file) or directly in your `docker-compose.yml`.
+   You need to enable the admin interface by setting the environment variable ```ADMIN_ENABLED``` to ```True```. This can be done in your environment configuration file (e.g., ```.env``` file) or directly in your `docker-compose.yml`. See [Environment Variables](Environment-Variables) for the full list.
 
    ```bash
    ADMIN_ENABLED=True
@@ -65,3 +65,7 @@ Here, you can view and edit data. For example, to edit an item image:
 1. Click on the **Items** entry.
 2. You will see a list of items. Click on the specific item you want to change.
 3. In the item detail view, you can update the image URL in the corresponding field.
+
+## See also
+- [Getting Started](Getting-Started)
+- [Environment Variables](Environment-Variables)

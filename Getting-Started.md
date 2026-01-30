@@ -13,6 +13,7 @@ This guide focuses on the recommended path: Docker Compose with the prebuilt rel
    - `TZ` (recommended)
 4. Optional metadata keys for richer matching:
    - `TMDB_API`, `MAL_API`, `IGDB_ID`, `IGDB_SECRET`, `STEAM_API_KEY`, `BGG_API_TOKEN`
+   - See [Environment Variables](Environment-Variables) for the full list.
 5. Start the stack:
    - `docker compose up -d`
 6. Open `http://localhost:8000` and log in.
@@ -35,13 +36,13 @@ This guide focuses on the recommended path: Docker Compose with the prebuilt rel
       >>> from users.models import User
       >>> User.objects.filter(username="your_username").update(is_staff=True, is_superuser=True)
       ```
-  - See the Admin Page wiki entry for details.
+  - See [Admin Page](Admin-Page) for details.
 
 ## First login: what to do next
 1. Connect integrations in Settings -> Integrations (Plex, Trakt, Pocket Casts, Last.fm, etc.).
 2. Run your first import in Settings -> Import.
-3. Visit History and Statistics; background caches may show "Refreshing ... in background" while they rebuild.
-4. Tune Preferences and Sidebar to control media types, sorting, and layout.
+3. Visit [History](History) and [Statistics](Statistics); background caches may show "Refreshing ... in background" while they rebuild.
+4. Tune [Preferences](Preferences) and Sidebar to control media types, sorting, and layout.
 
 ## Running from source (local dev)
 If you are not using Docker, you will need Redis and a Celery worker/beat process for imports and cache refreshes.

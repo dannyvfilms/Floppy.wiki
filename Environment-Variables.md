@@ -18,7 +18,7 @@ This page outlines the environment variables used in the YamTrack project.
 
 ## Media Import
 
-See https://github.com/FuzzyGrim/Yamtrack/wiki/Media-Import-Configuration.
+See [Media Import Configuration](Media-Import-Configuration).
 
 ## Redis and Django Settings
 
@@ -44,7 +44,7 @@ See https://github.com/FuzzyGrim/Yamtrack/wiki/Media-Import-Configuration.
 | ```TZ```                            | Timezone (e.g., ```Europe/Berlin```). Default to ```UTC```.                                                                                                                                               |
 | ```WEB_CONCURRENCY```              | Number of web server processes. Default to ```1```, but it's recommended to have a value of [(2 x num cores) + 1](https://docs.gunicorn.org/en/latest/design.html#how-many-workers).                 |
 | ```SOCIAL_PROVIDERS```             | Comma-separated list of social authentication providers to enable (e.g., ```allauth.socialaccount.providers.openid_connect,allauth.socialaccount.providers.github```).                                 |
-| ```SOCIALACCOUNT_PROVIDERS```      | JSON configuration for social providers. See the [Wiki](https://github.com/FuzzyGrim/Yamtrack/wiki/Social-Authentication-in-Yamtrack) for an OIDC configuration example.                           |
+| ```SOCIALACCOUNT_PROVIDERS```      | JSON configuration for social providers. See [Social Authentication in Yamtrack](Social-Authentication-in-Yamtrack) for an OIDC configuration example.                           |
 | ```ACCOUNT_DEFAULT_HTTP_PROTOCOL```| Protocol for social providers. If your ```redirect_uri``` in OIDC config is ```https```, set this to ```https```. Default is determined based on your ```CSRF``` settings.                                       |
 | ```ACCOUNT_LOGOUT_REDIRECT_URL```  | Absolute URL to redirect users after logout. Useful for OpenID Connect providers to ensure complete logout from the external authentication provider. |
 | ```SOCIALACCOUNT_ONLY```           | Default to ```False```. Set to ```True``` to disable local authentication when using social authentication only.                                                                                         |
@@ -113,6 +113,11 @@ Here's the updated section to add to your wiki:
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ```REQUESTS_CA_BUNDLE```           | Path to a custom CA certificate bundle file for SSL verification. Useful for self-hosted authentication providers with self-signed certificates (e.g., ```/etc/ssl/certs/ca-certificates.crt```). This requires the CA certificate to be present in the host's CA bundle.|
 
+## See also
+- [Getting Started](Getting-Started)
+- [Admin Page](Admin-Page)
+- [Media Import Configuration](Media-Import-Configuration)
+- [Social Authentication in Yamtrack](Social-Authentication-in-Yamtrack)
 
 
 

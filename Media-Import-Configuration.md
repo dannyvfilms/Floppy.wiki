@@ -1,6 +1,6 @@
 Most media import sources can be used directly by entering your username or importing via CSV without any additional configuration. This guide covers only those services that may require special setup for certain scenarios.
 
-> Note: The import process matches your data with the IDs from the sources that Yamtrack uses. Each media type uses different sources, so make sure to have them properly configured. See [Media Sources](https://github.com/FuzzyGrim/Yamtrack/wiki/Environment-Variables#media-sources) for more information.
+> Note: The import process matches your data with the IDs from the sources that Yamtrack uses. Each media type uses different sources, so make sure to have them properly configured. See the Media Sources section in [Environment Variables](Environment-Variables) for more information.
 
 ## Trakt
 
@@ -98,4 +98,8 @@ Use this format to bulk-import media into YamTrack. Every row represents a singl
 | end_date         | No        | 2023-02-10 22:15:00+00:00                               | Same format as ```start_date```. |
 | progress         | No        | 10                                                      | Numeric progress (e.g., chapters, pages, minutes). Ignored for tv and season because progress is tracked with episode rows. |
 
+## See also
+- [Search and Add](Search-and-Add)
+- [Getting Started](Getting-Started)
+- [Environment Variables](Environment-Variables)
 

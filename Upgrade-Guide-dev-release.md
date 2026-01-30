@@ -27,7 +27,7 @@ This release adds new data models and tables. Expect migrations for:
 - Collection metadata (CollectionEntry) and metadata backfill tracking.
 
 ## New caches: History and Statistics
-History and Statistics now use background caching. After upgrade you may see banners like
+[History](History) and [Statistics](Statistics) now use background caching. After upgrade you may see banners like
 "Refreshing history in background..." or "Refreshing statistics in background...".
 This is expected on first load or after a refresh:
 - Keep Redis and Celery running to allow cache rebuilds.
@@ -44,6 +44,7 @@ Environment variables you may need:
 - `LASTFM_API_KEY`
 - `BGG_API_TOKEN`
 - Plex tuning: `PLEX_*` (client identifier, SSL verify, history page size)
+See [Environment Variables](Environment-Variables) for the full list.
 
 Webhook endpoints now include your user token. You can copy the correct URLs from
 Settings -> Integrations.
@@ -61,3 +62,9 @@ Settings -> Integrations.
 - 403s behind a reverse proxy
   - Cause: missing `URLS` in env.
   - Fix: set `URLS` to your public base URL(s).
+
+## See also
+- [Getting Started](Getting-Started)
+- [Environment Variables](Environment-Variables)
+- [History](History)
+- [Statistics](Statistics)
