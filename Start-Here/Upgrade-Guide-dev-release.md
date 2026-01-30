@@ -27,7 +27,7 @@ This release adds new data models and tables. Expect migrations for:
 - Collection metadata (CollectionEntry) and metadata backfill tracking.
 
 ## New caches: History and Statistics
-[History](History) and [Statistics](Statistics) now use background caching. After upgrade you may see banners like
+[History](User-Guide/History) and [Statistics](User-Guide/Statistics) now use background caching. After upgrade you may see banners like
 "Refreshing history in background..." or "Refreshing statistics in background...".
 This is expected on first load or after a refresh:
 - Keep Redis and Celery running to allow cache rebuilds.
@@ -64,7 +64,7 @@ Settings -> Integrations.
   - Fix: set `URLS` to your public base URL(s).
 
 ## See also
-- [Getting Started](Getting-Started)
+- [Getting Started](Start-Here/Getting-Started)
 - [Environment Variables](Environment-Variables)
-- [History](History)
-- [Statistics](Statistics)
+- [History](User-Guide/History)
+- [Statistics](User-Guide/Statistics)

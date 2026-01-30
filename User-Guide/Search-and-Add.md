@@ -3,7 +3,7 @@
 Yamtrack's search lives in the top bar and is the fastest way to add items. It respects your enabled media types, supports multiple sources per type, and includes a barcode scan flow for books.
 
 ## Search dropdown and enabled media types
-- The media type dropdown is populated from your enabled media types (Settings -> Sidebar; see [Preferences](Preferences) for related settings).
+- The media type dropdown is populated from your enabled media types (Settings -> Sidebar; see [Preferences](User-Guide/Preferences) for related settings).
 - Disabled types are removed from the dropdown (and from the sidebar, calendar, and notifications).
 - Your last used search type is remembered; if you are on a TV Season page it defaults to TV.
 
@@ -14,7 +14,7 @@ Yamtrack's search lives in the top bar and is the fastest way to add items. It r
   - Clicking an Artist or Album result creates it and takes you to its detail page.
 
 ## Adding items and tracking basics
-- Click a poster/card to open the item detail page (see [Media Details and Tracking](Media-Details-and-Tracking)).
+- Click a poster/card to open the item detail page (see [Media Details and Tracking](User-Guide/Media-Details-and-Tracking)).
 - Use the track/edit button on a result card to add it to your tracker.
   - You can set status (Planning, In progress, Completed, Paused, Dropped), score, and progress.
 - Use the Lists button to add items to custom lists.
@@ -39,7 +39,7 @@ Tips for better scans:
 - Barcode scan error: refresh the page to reload ZXing, use a clearer image, or enter the ISBN manually.
 
 ## See also
-- [Media Details and Tracking](Media-Details-and-Tracking)
-- [Home and Media Lists](Home-and-Media-Lists)
-- [Preferences](Preferences)
+- [Media Details and Tracking](User-Guide/Media-Details-and-Tracking)
+- [Home and Media Lists](User-Guide/Home-and-Media-Lists)
+- [Preferences](User-Guide/Preferences)
 - [Media Import Configuration](Media-Import-Configuration)

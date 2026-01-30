@@ -7,15 +7,15 @@ Choose how dates and times display across the app:
 - Date format options include system locale, ISO‑8601, and several common month/day/year styles.
 - Time format options include 12‑hour and 24‑hour variants.
 
-## Game logging style (History)
+## Game logging style (User-Guide/History)
 Controls how game and board‑game activity appears in History:
 - **Sessions:** one entry per play session (exact history).
 - **Repeats:** spreads total time/plays across the date range.
-See [History](History) for how these views render.
+See [History](User-Guide/History) for how these views render.
 
 ## Statistics default range
 There isn’t a separate toggle here. Your default range updates automatically whenever you pick a **predefined** range on the Statistics page (e.g., “Last 12 Months”, “All Time”).
-See [Statistics](Statistics) for range picker behavior.
+See [Statistics](User-Guide/Statistics) for range picker behavior.
 
 ## Mobile layout + quick season update
 - **Mobile Grid Layout:** compact (3 columns) vs comfortable (2 columns).
@@ -33,9 +33,9 @@ Under **Automation → Library Management** you can add rules that automatically
 ## Home page & progress toggles
 - **Show Planned Items on Home:** disabled / combined / separated.
 - **Book/Comic/Manga Progress Format:** percentage vs pages/issues/chapters.
-For list behavior and sorting, see [Home and Media Lists](Home-and-Media-Lists).
+For list behavior and sorting, see [Home and Media Lists](User-Guide/Home-and-Media-Lists).
 
 ## See also
-- [History](History)
-- [Statistics](Statistics)
-- [Search and Add](Search-and-Add)
+- [History](User-Guide/History)
+- [Statistics](User-Guide/Statistics)
+- [Search and Add](User-Guide/Search-and-Add)

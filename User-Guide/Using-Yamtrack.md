@@ -1,6 +1,6 @@
 # Using Yamtrack (Overview)
 
-Yamtrack is built around a simple loop: track items as you watch, read, or play them, and Yamtrack turns that activity into [History](History) and [Statistics](Statistics). Imports and webhooks can automate most of this, while [Preferences](Preferences) and Collection let you shape how everything is displayed.
+Yamtrack is built around a simple loop: track items as you watch, read, or play them, and Yamtrack turns that activity into [History](User-Guide/History) and [Statistics](User-Guide/Statistics). Imports and webhooks can automate most of this, while [Preferences](User-Guide/Preferences) and Collection let you shape how everything is displayed.
 
 ## The mental model
 
@@ -23,13 +23,13 @@ Yamtrack is built around a simple loop: track items as you watch, read, or play 
 - Collection data can drive filters and display badges in list and detail views.
 
 ## Core pages
-- [Getting Started](Getting-Started)
-- [Search and Add](Search-and-Add)
-- [Home and Media Lists](Home-and-Media-Lists)
-- [Media Details and Tracking](Media-Details-and-Tracking)
-- [History](History)
-- [Statistics](Statistics)
-- [Preferences](Preferences)
+- [Getting Started](Start-Here/Getting-Started)
+- [Search and Add](User-Guide/Search-and-Add)
+- [Home and Media Lists](User-Guide/Home-and-Media-Lists)
+- [Media Details and Tracking](User-Guide/Media-Details-and-Tracking)
+- [History](User-Guide/History)
+- [Statistics](User-Guide/Statistics)
+- [Preferences](User-Guide/Preferences)
 - [Integrations Overview](Integrations-Overview)
 - [Media Types Overview](Media-Types-Overview)
 - [Collection](Collection)

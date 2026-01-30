@@ -1,6 +1,6 @@
 # Home and Media Lists
 
-This page explains how the Home view and per‑media list pages behave: sorting, direction toggles, filters, and special handling for music and podcasts. For layout and display settings, see [Preferences](Preferences).
+This page explains how the Home view and per‑media list pages behave: sorting, direction toggles, filters, and special handling for music and podcasts. For layout and display settings, see [Preferences](User-Guide/Preferences).
 
 ## Home sorting
 The Home page shows your **In Progress** items (and Planned items if enabled in Preferences).
@@ -54,6 +54,6 @@ Music and Podcast list pages show **trackers**, not individual items:
 Sorting still works (Title, Rating, Start Date), but some item‑level filters (like collection) are not applicable.
 
 ## See also
-- [Preferences](Preferences)
-- [Search and Add](Search-and-Add)
+- [Preferences](User-Guide/Preferences)
+- [Search and Add](User-Guide/Search-and-Add)
 - [Collection](Collection)

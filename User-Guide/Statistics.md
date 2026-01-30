@@ -17,7 +17,7 @@ Custom ranges:
 - Custom ranges compute on demand (they are not stored as long-lived cached pages).
 
 Default range:
-- The page defaults to your **Statistics default range** preference (see [Preferences](Preferences)).
+- The page defaults to your **Statistics default range** preference (see [Preferences](User-Guide/Preferences)).
 
 ## Refresh button + cache banners
 - The refresh button forces a rebuild of the current range.
@@ -47,7 +47,7 @@ Per‑media sections:
 - **TV, Movies, Games, Music, Podcasts**: full activity breakdowns and top lists.
 - **Anime and Board Games**: appear in top-played sections and hours-by-media cards when present.
 
-## Why Statistics may differ from raw [History](History)
+## Why Statistics may differ from raw [History](User-Guide/History)
 Statistics are aggregated and cached, so they can look different from a raw History timeline:
 - **Aggregation:** repeated plays are counted and grouped (e.g., music by album/day, podcasts by show/episode).
 - **Game logging style:** “sessions” vs “repeats” changes how game activity is spread across days.
@@ -55,6 +55,6 @@ Statistics are aggregated and cached, so they can look different from a raw Hist
 - **Caching:** predefined ranges use cached data; new activity may appear after the next refresh.
 
 ## See also
-- [History](History)
-- [Preferences](Preferences)
-- [Search and Add](Search-and-Add)
+- [History](User-Guide/History)
+- [Preferences](User-Guide/Preferences)
+- [Search and Add](User-Guide/Search-and-Add)

@@ -101,4 +101,4 @@ REGISTRATION=False
 
 ## See also
 - [Environment Variables](Environment-Variables)
-- [Getting Started](Getting-Started)
+- [Getting Started](Start-Here/Getting-Started)

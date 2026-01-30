@@ -15,10 +15,10 @@ History respects your enabled media types (Settings -> Sidebar). If a type is di
 The History page does **not** have its own filter UI. Instead, it opens filtered views when you arrive from other pages (via History buttons/links).
 
 Common entry points to filtered history:
-- **[Media details pages](Media-Details-and-Tracking)** (TV/Season/Movie/Music/Podcast/Game/Board Game) -> "History" or "Activity History" links.
+- **[Media details pages](User-Guide/Media-Details-and-Tracking)** (TV/Season/Movie/Music/Podcast/Game/Board Game) -> "History" or "Activity History" links.
 - **Media cards** (grid/list cards include a History button).
-- **[Statistics](Statistics) cards** (e.g., genre cards and other “view history” links).
-- **Music artist/album detail pages** (History button; see [Media Details and Tracking](Media-Details-and-Tracking)).
+- **[Statistics](User-Guide/Statistics) cards** (e.g., genre cards and other “view history” links).
+- **Music artist/album detail pages** (History button; see [Media Details and Tracking](User-Guide/Media-Details-and-Tracking)).
 
 Once filtered, History switches to a paginated day list instead of the default month view.
 
@@ -46,13 +46,13 @@ History is cached for speed:
 - **Filtered views** bypass the cache and compute on demand, so they skip the refresh banner.
 
 ## Game logging styles (sessions vs repeats)
-You can choose a default game logging style in [Preferences](Preferences):
+You can choose a default game logging style in [Preferences](User-Guide/Preferences):
 - **Sessions:** one entry per play session with a date range and total time/plays.
 - **Repeats:** spreads total time/plays across each day between start and end dates.
 
 You can also override the style for a specific History view using `logging_style=sessions` or `logging_style=repeats`.
 
 ## See also
-- [Search and Add](Search-and-Add)
-- [Statistics](Statistics)
-- [Preferences](Preferences)
+- [Search and Add](User-Guide/Search-and-Add)
+- [Statistics](User-Guide/Statistics)
+- [Preferences](User-Guide/Preferences)

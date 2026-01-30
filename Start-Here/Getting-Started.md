@@ -41,8 +41,8 @@ This guide focuses on the recommended path: Docker Compose with the prebuilt rel
 ## First login: what to do next
 1. Connect integrations in Settings -> Integrations (Plex, Trakt, Pocket Casts, Last.fm, etc.).
 2. Run your first import in Settings -> Import.
-3. Visit [History](History) and [Statistics](Statistics); background caches may show "Refreshing ... in background" while they rebuild.
-4. Tune [Preferences](Preferences) and Sidebar to control media types, sorting, and layout.
+3. Visit [History](User-Guide/History) and [Statistics](User-Guide/Statistics); background caches may show "Refreshing ... in background" while they rebuild.
+4. Tune [Preferences](User-Guide/Preferences) and Sidebar to control media types, sorting, and layout.
 
 ## Running from source (local dev)
 If you are not using Docker, you will need Redis and a Celery worker/beat process for imports and cache refreshes.
@@ -50,4 +50,4 @@ See the AGENTS.md Quickstart or README for the full local dev flow.
 
 ## Upgrading?
 If you are moving from `dev` to `release`, follow the Upgrade Guide:
-- [Upgrade Guide (dev -> release)](Upgrade-Guide-dev-release)
+- [Upgrade Guide (dev -> release)](Start-Here/Upgrade-Guide-dev-release)

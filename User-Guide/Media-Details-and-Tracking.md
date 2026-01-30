@@ -6,7 +6,7 @@ The media detail page is the control center for an item: it shows provider metad
 - Add an item to your tracker/library from the primary button at the top.
 - Edit status, progress, score, start/end dates, and notes through the track modal.
 - Review the **Your History** panel for progress or last played, and expand past repeats or sessions.
-- Use **Actions** to add items to custom lists, open a filtered [History](History) view, or sync metadata.
+- Use **Actions** to add items to custom lists, open a filtered [History](User-Guide/History) view, or sync metadata.
 - Browse related items when the source provides them.
 
 ## Episode and track interactions
@@ -25,8 +25,8 @@ The media detail page is the control center for an item: it shows provider metad
 - **Podcast:** show detail pages track at the show level, with per-episode play tracking underneath. History links open a filtered view for the show while episode modals show per-episode plays.
 
 ## See also
-- [Search and Add](Search-and-Add)
-- [Home and Media Lists](Home-and-Media-Lists)
-- [History](History)
-- [Preferences](Preferences)
+- [Search and Add](User-Guide/Search-and-Add)
+- [Home and Media Lists](User-Guide/Home-and-Media-Lists)
+- [History](User-Guide/History)
+- [Preferences](User-Guide/Preferences)
 - [Collection](Collection)
