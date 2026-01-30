@@ -236,6 +236,68 @@ Comics are progress-based media with issue tracking, sourced from ComicVine.
 **Common notes**
 - If issue counts look off, try refreshing metadata.
 
+# Games
+
+Games are play-based media with optional time tracking. They can be logged as sessions or repeats depending on your preferences.
+
+**Provider and IDs**
+- **Primary provider:** IGDB.
+- Game items are keyed by IGDB IDs.
+
+**Tracking model**
+- Games can be logged in two styles:
+  - **Sessions:** each play session is a single history entry.
+  - **Repeats:** total plays/time are spread across the date range.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+
+**History behavior**
+- History entries reflect your logging style (sessions vs repeats).
+- You can override logging style per History view.
+
+**Details page behavior**
+- The track/edit modal updates status, score, and time/plays.
+- The History button opens a filtered History view for the game.
+
+**Sorting and lists**
+- Game lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
+- Progress is typically time-based when time tracking is enabled.
+
+**Imports and integrations**
+- Imports map IGDB IDs to Yamtrack games.
+- Steam imports can populate play history and statuses.
+
+**Common notes**
+- If time totals look off, verify your logging style in Preferences.
+
+# Board Games
+
+Board games are play-based media sourced from BoardGameGeek (BGG).
+
+**Provider and IDs**
+- **Primary provider:** BoardGameGeek (BGG).
+- Board game items are keyed by BGG IDs.
+
+**Tracking model**
+- Plays are the default unit of progress.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+
+**History behavior**
+- Each play creates a History entry.
+- Logging style settings apply similarly to games.
+
+**Details page behavior**
+- The track/edit modal updates play counts and status.
+- The History button opens a filtered History view for the board game.
+
+**Sorting and lists**
+- Board game lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
+
+**Imports and integrations**
+- Imports map BGG IDs to Yamtrack board games.
+
+**Common notes**
+- If play counts look off, check for duplicate entries from imports and adjust as needed.
+
 # Next up: per-type details
 
 Each media type will get its own section (or dedicated page) with:
