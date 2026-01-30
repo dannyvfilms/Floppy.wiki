@@ -298,14 +298,64 @@ Board games are play-based media sourced from BoardGameGeek (BGG).
 **Common notes**
 - If play counts look off, check for duplicate entries from imports and adjust as needed.
 
-# Next up: per-type details
+# Music
 
-Each media type will get its own section (or dedicated page) with:
-- What fields are tracked and how progress is stored
-- Provider-specific quirks or limitations
-- Import options and recommended integrations
+Music uses a dedicated hierarchy: **Artist → Album → Track**. Plays are tracked at the track level and roll up to albums and artists.
 
-For now, see the User Guide for how tracking and history work across types:
+**Provider and IDs**
+- **Primary provider:** MusicBrainz.
+- Artists and albums are keyed by MusicBrainz IDs; track data is pulled from MusicBrainz releases.
+
+**Tracking model**
+- Tracks are the unit of progress; each play creates a History entry.
+- Artist and Album trackers summarize play counts and status.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+
+**History behavior**
+- Track plays roll up to album and artist history summaries.
+- History entries are grouped by album/day in timeline views.
+
+**Details page behavior**
+- Artist pages link to albums; album pages list tracks with per-track play history.
+- History buttons open filtered History views for artist/album/track.
+
+**Imports and integrations**
+- Last.fm and Plex can scrobble plays into History.
+- MusicBrainz metadata sync populates discography and track lists.
+
+**Common notes**
+- If track lists are incomplete, sync metadata on the artist/album page.
+
+# Podcasts
+
+Podcasts use a **Show → Episode** hierarchy. Plays are tracked per episode and roll up to the show.
+
+**Provider and IDs**
+- **Primary provider:** Pocket Casts.
+- Shows and episodes are keyed by Pocket Casts IDs; RSS fallback fills gaps when needed.
+
+**Tracking model**
+- Episodes are the unit of progress; each play creates a History entry.
+- Show trackers summarize play counts and status.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+
+**History behavior**
+- Episode plays roll up to show-level summaries.
+- History entries are grouped under the show in timeline views.
+
+**Details page behavior**
+- Show pages list episodes with per-episode tracking.
+- “Mark All Played” is available when unplayed episodes exist.
+- History buttons open filtered History views for the show.
+
+**Imports and integrations**
+- Pocket Casts imports can bring in playback history.
+- Plex webhooks can scrobble podcast episodes when Plex classifies them as episodes (not user-configurable).
+
+**Common notes**
+- If episode metadata is missing, try re-syncing the show or rely on RSS fallback.
+
+# See also
 - [Search and Add](2-User-Guide#search-and-add)
 - [Media Details and Tracking](2-User-Guide#media-details-and-tracking)
 - [History](2-User-Guide#history)
