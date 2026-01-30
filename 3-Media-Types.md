@@ -172,6 +172,70 @@ Manga is progress-based media with chapter tracking. It is sourced from MyAnimeL
 **Common notes**
 - If chapter counts look off, try refreshing metadata or switching providers.
 
+# Books
+
+Books are progress-based media with page tracking. Yamtrack supports multiple book providers and includes an ISBN scan flow in Search for faster adding.
+
+**Provider and IDs**
+- **Primary provider:** Hardcover.
+- **Alternate provider:** OpenLibrary.
+- Book items are keyed by provider IDs; switching providers creates a separate entry.
+
+**Tracking model**
+- Pages are the default unit of progress.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+- Start/end dates are supported and show up in lists and history.
+
+**History behavior**
+- Progress updates generate History entries.
+- Re-reads can create multiple history entries depending on how you log progress.
+
+**Details page behavior**
+- The track/edit modal updates page progress and status.
+- The History button opens a filtered History view for the book.
+
+**Sorting and lists**
+- Book lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
+- Progress is based on pages when available.
+
+**Imports and integrations**
+- Imports map provider IDs to Yamtrack book items.
+- Barcode (ISBN) scanning is available in Search when the media type is Book. See [Search and Add](2-User-Guide#search-and-add) for the scan flow.
+
+**Common notes**
+- If page counts look off, try refreshing metadata or switching providers.
+
+# Comics
+
+Comics are progress-based media with issue tracking, sourced from ComicVine.
+
+**Provider and IDs**
+- **Primary provider:** ComicVine.
+- Comic items are keyed by ComicVine IDs.
+
+**Tracking model**
+- Issues are the default unit of progress.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+- Start/end dates are supported and show up in lists and history.
+
+**History behavior**
+- Progress updates generate History entries.
+- Re-reads can create multiple history entries depending on how you log progress.
+
+**Details page behavior**
+- The track/edit modal updates issue progress and status.
+- The History button opens a filtered History view for the comic.
+
+**Sorting and lists**
+- Comic lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
+- Progress is based on issues when available.
+
+**Imports and integrations**
+- Imports map ComicVine IDs to Yamtrack comic items.
+
+**Common notes**
+- If issue counts look off, try refreshing metadata.
+
 # Next up: per-type details
 
 Each media type will get its own section (or dedicated page) with:
