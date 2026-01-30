@@ -7,6 +7,7 @@ Highlights:
 - Progress media (Books, Manga, Comics) track pages/chapters/issues.
 - Play media (Movies, Games, Board Games, Music) track plays and/or time.
 - Music and Podcasts include dedicated hierarchies (artist/album/track and show/episode).
+- Anime can be tracked under **TV** (TMDB) or as **Anime** (MAL). You only need one path.
 
 # Providers per type (high-level)
 
@@ -76,6 +77,7 @@ TV shows are episode-based media. Tracking is centered on episodes and seasons, 
 **Provider and IDs**
 - **Primary provider:** TMDB.
 - Shows, seasons, and episodes are keyed off TMDB IDs; seasons are nested under their parent show.
+- Anime series can be tracked here via TMDB if you prefer TV-style metadata.
 
 **Tracking model**
 - Episodes are the unit of progress; marking an episode watched creates History entries.
@@ -98,10 +100,39 @@ TV shows are episode-based media. Tracking is centered on episodes and seasons, 
 **Imports and integrations**
 - Imports can mark episodes as watched and set show status.
 - Plex can supply play history and collection metadata when connected.
+- Plex webhooks classify media by Plex type (Episode/Movie/Track), so anime in Plex typically scrobbles as **TV** and is not user-configurable.
 
 **Common notes**
 - If a show looks “caught up,” it can still be In Progress with zero episodes left.
 - If time-left values look off, check episode runtimes and refresh metadata.
+
+# Anime
+
+Anime is episode-based media sourced from MyAnimeList (MAL). It behaves like TV, but uses MAL IDs and metadata.
+
+**Provider and IDs**
+- **Primary provider:** MyAnimeList (MAL).
+- Anime items are keyed by MAL IDs; searches and metadata refreshes come from MAL.
+- If you already track an anime as a TV show via TMDB, you don’t need a separate Anime entry.
+
+**Tracking model**
+- Episodes are the unit of progress; marking an episode watched creates History entries.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+
+**History behavior**
+- Each completed episode generates a History entry.
+- History filters can target the show or specific seasons (if the provider data includes them).
+
+**Details page behavior**
+- Anime uses the TV-style episode list and season grouping when available.
+- The History button opens a filtered History view for the anime.
+
+**Imports and integrations**
+- Imports map MAL entries to Yamtrack anime items.
+- Plex webhooks use Plex’s own media type classification (Episode/Movie/Track), so anime in Plex typically scrobbles as **TV**, not MAL, and this is not user-configurable.
+
+**Common notes**
+- If MAL metadata is missing or incomplete, try re-syncing metadata or search by alternate titles.
 
 # Next up: per-type details
 
