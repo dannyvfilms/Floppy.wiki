@@ -139,6 +139,39 @@ Anime is episode-based media sourced from MyAnimeList (MAL). It behaves like TV,
 **Common notes**
 - If MAL metadata is missing or incomplete, try re-syncing metadata or search by alternate titles.
 
+# Manga
+
+Manga is progress-based media with chapter tracking. It is sourced from MyAnimeList (MAL) by default, with MangaUpdates as an alternate provider.
+
+**Provider and IDs**
+- **Primary provider:** MyAnimeList (MAL).
+- **Alternate provider:** MangaUpdates (optional).
+- Manga items are keyed by provider IDs; switching providers creates a separate entry.
+
+**Tracking model**
+- Chapters are the default unit of progress; you can also log numeric progress values.
+- Status values match other types (Planning, In progress, Completed, Paused, Dropped).
+- Start/end dates are supported and show up in lists and history.
+
+**History behavior**
+- Progress updates generate History entries.
+- Re-reads can create multiple history entries depending on how you log progress.
+
+**Details page behavior**
+- The track/edit modal updates chapter progress and status.
+- The History button opens a filtered History view for the manga.
+
+**Sorting and lists**
+- Manga lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
+- Progress is based on chapters when available.
+
+**Imports and integrations**
+- Imports map MAL entries to Yamtrack manga items.
+- Plex webhooks do not natively classify manga; use MAL/MangaUpdates imports instead.
+
+**Common notes**
+- If chapter counts look off, try refreshing metadata or switching providers.
+
 # Next up: per-type details
 
 Each media type will get its own section (or dedicated page) with:
