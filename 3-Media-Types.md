@@ -35,6 +35,9 @@ Highlights:
 - **Music**: track-level plays roll up to album and artist history.
 - **Podcasts**: episode-level plays roll up to show history.
 
+**Collection metadata (applies across media types)**
+Collection is a physical/format metadata layer (resolution, HDR, audio codec/channels, bitrate, 3D, collected date) that is populated from integrations (primarily Plex/Jellyfin/Emby). Collection data is fetched in the background and may show a “Fetching collection data…” banner on detail pages. **Manual collection entry editing is not supported in the UI yet**—collection data is currently integration-driven.
+
 # Movies
 
 Movies are play-based media. Each time you mark a movie as watched, Yamtrack records a play in History and updates your stats.
@@ -57,6 +60,10 @@ Movies are play-based media. Each time you mark a movie as watched, Yamtrack rec
 - The track/edit button is the main control for status and rating.
 - The History button opens a filtered History view for the movie.
 - Collection metadata (resolution/HDR/audio/bitrate) can appear when fetched from Plex/Jellyfin/Emby.
+
+**Collection data**
+- Movies can show resolution, HDR, audio codec/channels, bitrate, 3D, and collected date.
+- Collection filters treat a movie as collected when collection metadata exists.
 
 **Sorting and lists**
 - Movie lists support the standard sort controls (Title, Rating, Start Date, End Date).
@@ -98,6 +105,11 @@ TV shows are episode-based media. Tracking is centered on episodes and seasons, 
 - The History button opens a filtered History view for the show or season.
 - Collection metadata can include season/episode collected counts and per-episode resolution when sourced from Plex/Jellyfin/Emby.
 
+**Collection data**
+- TV shows show collected season/episode counts; seasons show collected episode counts.
+- Episodes can display per-episode metadata (resolution/HDR/audio/bitrate) when available.
+- Collection filters treat a show as collected if any episode is collected.
+
 **Sorting and lists**
 - TV lists support a **Time Left** sort that uses episode runtimes (when available).
 - Time Left groups active in-progress shows first, then completed and dropped shows.
@@ -132,6 +144,10 @@ Anime is episode-based media sourced from MyAnimeList (MAL). It behaves like TV,
 - Anime uses the TV-style episode list and season grouping when available.
 - The History button opens a filtered History view for the anime.
 
+**Collection data**
+- Collection works the same as TV when anime is tracked via TMDB.
+- MAL-based anime may not have collection metadata unless matched from Plex/Jellyfin/Emby.
+
 **Imports and integrations**
 - Imports map MAL entries to Yamtrack anime items.
 - Plex webhooks use Plex’s own media type classification (Episode/Movie/Track), so anime in Plex typically scrobbles as **TV**, not MAL, and this is not user-configurable.
@@ -160,6 +176,9 @@ Manga is progress-based media with chapter tracking. It is sourced from MyAnimeL
 **Details page behavior**
 - The track/edit modal updates chapter progress and status.
 - The History button opens a filtered History view for the manga.
+
+**Collection data**
+- Collection metadata is not typically populated for manga.
 
 **Sorting and lists**
 - Manga lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
@@ -194,6 +213,9 @@ Books are progress-based media with page tracking. Yamtrack supports multiple bo
 - The track/edit modal updates page progress and status.
 - The History button opens a filtered History view for the book.
 
+**Collection data**
+- Collection metadata is not typically populated for books.
+
 **Sorting and lists**
 - Book lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
 - Progress is based on pages when available.
@@ -225,6 +247,9 @@ Comics are progress-based media with issue tracking, sourced from ComicVine.
 **Details page behavior**
 - The track/edit modal updates issue progress and status.
 - The History button opens a filtered History view for the comic.
+
+**Collection data**
+- Collection metadata is not typically populated for comics.
 
 **Sorting and lists**
 - Comic lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
@@ -258,6 +283,9 @@ Games are play-based media with optional time tracking. They can be logged as se
 - The track/edit modal updates status, score, and time/plays.
 - The History button opens a filtered History view for the game.
 
+**Collection data**
+- Collection metadata is not typically populated for games.
+
 **Sorting and lists**
 - Game lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
 - Progress is typically time-based when time tracking is enabled.
@@ -289,6 +317,9 @@ Board games are play-based media sourced from BoardGameGeek (BGG).
 - The track/edit modal updates play counts and status.
 - The History button opens a filtered History view for the board game.
 
+**Collection data**
+- Collection metadata is not typically populated for board games.
+
 **Sorting and lists**
 - Board game lists support standard sorting (Title, Rating, Progress, Start Date, End Date).
 
@@ -319,6 +350,10 @@ Music uses a dedicated hierarchy: **Artist → Album → Track**. Plays are trac
 - Artist pages link to albums; album pages list tracks with per-track play history.
 - History buttons open filtered History views for artist/album/track.
 
+**Collection data**
+- Track entries can include audio codec/channels and bitrate from Plex/Jellyfin/Emby.
+- Album pages aggregate collection metadata across tracked tracks.
+
 **Imports and integrations**
 - Last.fm and Plex can scrobble plays into History.
 - MusicBrainz metadata sync populates discography and track lists.
@@ -347,6 +382,9 @@ Podcasts use a **Show → Episode** hierarchy. Plays are tracked per episode and
 - Show pages list episodes with per-episode tracking.
 - “Mark All Played” is available when unplayed episodes exist.
 - History buttons open filtered History views for the show.
+
+**Collection data**
+- Collection metadata is not shown for podcasts.
 
 **Imports and integrations**
 - Pocket Casts imports can bring in playback history.
