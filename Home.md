@@ -28,6 +28,3 @@ If a link is missing, the page is queued in the reorg plan and will appear as th
 
 # Version and fork info
 You can see the running version and commit hash in Yamtrack under Settings -> About. Public pages may also show the fork owner in the footer when configured. The version uses `COMMIT_SHA` when present.
-
-# Existing pages (legacy until reorg)
-- Legacy pages for admin and configuration have been merged into [Admin and Operations](6.-Admin-and-Operations#admin-guide).
