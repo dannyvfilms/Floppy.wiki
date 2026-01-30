@@ -1,6 +1,6 @@
 # Using Yamtrack (Overview)
 
-Yamtrack is built around a simple loop: track items as you watch, read, or play them, and Yamtrack turns that activity into [History](User-Guide#history) and [Statistics](User-Guide#statistics). Imports and webhooks can automate most of this, while [Preferences](User-Guide#preferences) and Collection let you shape how everything is displayed.
+Yamtrack is built around a simple loop: track items as you watch, read, or play them, and Yamtrack turns that activity into [History](2-User-Guide#history) and [Statistics](2-User-Guide#statistics). Imports and webhooks can automate most of this, while [Preferences](2-User-Guide#preferences) and Collection let you shape how everything is displayed.
 
 **The mental model**
 
@@ -23,15 +23,15 @@ Yamtrack is built around a simple loop: track items as you watch, read, or play 
 - Collection data can drive filters and display badges in list and detail views.
 
 **Core pages**
-- [Getting Started](Start-Here#getting-started)
-- [Search and Add](User-Guide#search-and-add)
-- [Home and Media Lists](User-Guide#home-and-media-lists)
-- [Media Details and Tracking](User-Guide#media-details-and-tracking)
-- [History](User-Guide#history)
-- [Statistics](User-Guide#statistics)
-- [Preferences](User-Guide#preferences)
+- [Getting Started](1-Start-Here#getting-started)
+- [Search and Add](2-User-Guide#search-and-add)
+- [Home and Media Lists](2-User-Guide#home-and-media-lists)
+- [Media Details and Tracking](2-User-Guide#media-details-and-tracking)
+- [History](2-User-Guide#history)
+- [Statistics](2-User-Guide#statistics)
+- [Preferences](2-User-Guide#preferences)
 - [Integrations Overview](Integrations-Overview)
-- [Media Types Overview](Media-Types-Overview)
+- [Media Types](3-Media-Types#supported-media-types-at-a-glance)
 - [Collection](Collection)
 
 
@@ -41,7 +41,7 @@ Yamtrack is built around a simple loop: track items as you watch, read, or play 
 Yamtrack's search lives in the top bar and is the fastest way to add items. It respects your enabled media types, supports multiple sources per type, and includes a barcode scan flow for books.
 
 **Search dropdown and enabled media types**
-- The media type dropdown is populated from your enabled media types (Settings -> Sidebar; see [Preferences](User-Guide#preferences) for related settings).
+- The media type dropdown is populated from your enabled media types (Settings -> Sidebar; see [Preferences](2-User-Guide#preferences) for related settings).
 - Disabled types are removed from the dropdown (and from the sidebar, calendar, and notifications).
 - Your last used search type is remembered; if you are on a TV Season page it defaults to TV.
 
@@ -52,7 +52,7 @@ Yamtrack's search lives in the top bar and is the fastest way to add items. It r
   - Clicking an Artist or Album result creates it and takes you to its detail page.
 
 **Adding items and tracking basics**
-- Click a poster/card to open the item detail page (see [Media Details and Tracking](User-Guide#media-details-and-tracking)).
+- Click a poster/card to open the item detail page (see [Media Details and Tracking](2-User-Guide#media-details-and-tracking)).
 - Use the track/edit button on a result card to add it to your tracker.
   - You can set status (Planning, In progress, Completed, Paused, Dropped), score, and progress.
 - Use the Lists button to add items to custom lists.
@@ -77,16 +77,16 @@ Tips for better scans:
 - Barcode scan error: refresh the page to reload ZXing, use a clearer image, or enter the ISBN manually.
 
 **See also**
-- [Media Details and Tracking](User-Guide#media-details-and-tracking)
-- [Home and Media Lists](User-Guide#home-and-media-lists)
-- [Preferences](User-Guide#preferences)
+- [Media Details and Tracking](2-User-Guide#media-details-and-tracking)
+- [Home and Media Lists](2-User-Guide#home-and-media-lists)
+- [Preferences](2-User-Guide#preferences)
 - [Media Import Configuration](Media-Import-Configuration)
 
 
 
 # Home and Media Lists
 
-This page explains how the Home view and per‑media list pages behave: sorting, direction toggles, filters, and special handling for music and podcasts. For layout and display settings, see [Preferences](User-Guide#preferences).
+This page explains how the Home view and per‑media list pages behave: sorting, direction toggles, filters, and special handling for music and podcasts. For layout and display settings, see [Preferences](2-User-Guide#preferences).
 
 **Home sorting**
 The Home page shows your **In Progress** items (and Planned items if enabled in Preferences).
@@ -140,8 +140,8 @@ Music and Podcast list pages show **trackers**, not individual items:
 Sorting still works (Title, Rating, Start Date), but some item‑level filters (like collection) are not applicable.
 
 **See also**
-- [Preferences](User-Guide#preferences)
-- [Search and Add](User-Guide#search-and-add)
+- [Preferences](2-User-Guide#preferences)
+- [Search and Add](2-User-Guide#search-and-add)
 - [Collection](Collection)
 
 
@@ -154,7 +154,7 @@ The media detail page is the control center for an item: it shows provider metad
 - Add an item to your tracker/library from the primary button at the top.
 - Edit status, progress, score, start/end dates, and notes through the track modal.
 - Review the **Your History** panel for progress or last played, and expand past repeats or sessions.
-- Use **Actions** to add items to custom lists, open a filtered [History](User-Guide#history) view, or sync metadata.
+- Use **Actions** to add items to custom lists, open a filtered [History](2-User-Guide#history) view, or sync metadata.
 - Browse related items when the source provides them.
 
 **Episode and track interactions**
@@ -173,10 +173,10 @@ The media detail page is the control center for an item: it shows provider metad
 - **Podcast:** show detail pages track at the show level, with per-episode play tracking underneath. History links open a filtered view for the show while episode modals show per-episode plays.
 
 **See also**
-- [Search and Add](User-Guide#search-and-add)
-- [Home and Media Lists](User-Guide#home-and-media-lists)
-- [History](User-Guide#history)
-- [Preferences](User-Guide#preferences)
+- [Search and Add](2-User-Guide#search-and-add)
+- [Home and Media Lists](2-User-Guide#home-and-media-lists)
+- [History](2-User-Guide#history)
+- [Preferences](2-User-Guide#preferences)
 - [Collection](Collection)
 
 
@@ -198,10 +198,10 @@ History respects your enabled media types (Settings -> Sidebar). If a type is di
 The History page does **not** have its own filter UI. Instead, it opens filtered views when you arrive from other pages (via History buttons/links).
 
 Common entry points to filtered history:
-- **[Media details pages](User-Guide#media-details-and-tracking)** (TV/Season/Movie/Music/Podcast/Game/Board Game) -> "History" or "Activity History" links.
+- **[Media details pages](2-User-Guide#media-details-and-tracking)** (TV/Season/Movie/Music/Podcast/Game/Board Game) -> "History" or "Activity History" links.
 - **Media cards** (grid/list cards include a History button).
-- **[Statistics](User-Guide#statistics) cards** (e.g., genre cards and other “view history” links).
-- **Music artist/album detail pages** (History button; see [Media Details and Tracking](User-Guide#media-details-and-tracking)).
+- **[Statistics](2-User-Guide#statistics) cards** (e.g., genre cards and other “view history” links).
+- **Music artist/album detail pages** (History button; see [Media Details and Tracking](2-User-Guide#media-details-and-tracking)).
 
 Once filtered, History switches to a paginated day list instead of the default month view.
 
@@ -229,16 +229,16 @@ History is cached for speed:
 - **Filtered views** bypass the cache and compute on demand, so they skip the refresh banner.
 
 **Game logging styles (sessions vs repeats)**
-You can choose a default game logging style in [Preferences](User-Guide#preferences):
+You can choose a default game logging style in [Preferences](2-User-Guide#preferences):
 - **Sessions:** one entry per play session with a date range and total time/plays.
 - **Repeats:** spreads total time/plays across each day between start and end dates.
 
 You can also override the style for a specific History view using `logging_style=sessions` or `logging_style=repeats`.
 
 **See also**
-- [Search and Add](User-Guide#search-and-add)
-- [Statistics](User-Guide#statistics)
-- [Preferences](User-Guide#preferences)
+- [Search and Add](2-User-Guide#search-and-add)
+- [Statistics](2-User-Guide#statistics)
+- [Preferences](2-User-Guide#preferences)
 
 
 
@@ -261,7 +261,7 @@ Custom ranges:
 - Custom ranges compute on demand (they are not stored as long-lived cached pages).
 
 Default range:
-- The page defaults to your **Statistics default range** preference (see [Preferences](User-Guide#preferences)).
+- The page defaults to your **Statistics default range** preference (see [Preferences](2-User-Guide#preferences)).
 
 **Refresh button + cache banners**
 - The refresh button forces a rebuild of the current range.
@@ -291,7 +291,7 @@ Per‑media sections:
 - **TV, Movies, Games, Music, Podcasts**: full activity breakdowns and top lists.
 - **Anime and Board Games**: appear in top-played sections and hours-by-media cards when present.
 
-**Why Statistics may differ from raw [History](User-Guide#history)**
+**Why Statistics may differ from raw [History](2-User-Guide#history)**
 Statistics are aggregated and cached, so they can look different from a raw History timeline:
 - **Aggregation:** repeated plays are counted and grouped (e.g., music by album/day, podcasts by show/episode).
 - **Game logging style:** “sessions” vs “repeats” changes how game activity is spread across days.
@@ -299,9 +299,9 @@ Statistics are aggregated and cached, so they can look different from a raw Hist
 - **Caching:** predefined ranges use cached data; new activity may appear after the next refresh.
 
 **See also**
-- [History](User-Guide#history)
-- [Preferences](User-Guide#preferences)
-- [Search and Add](User-Guide#search-and-add)
+- [History](2-User-Guide#history)
+- [Preferences](2-User-Guide#preferences)
+- [Search and Add](2-User-Guide#search-and-add)
 
 
 
@@ -314,15 +314,15 @@ Choose how dates and times display across the app:
 - Date format options include system locale, ISO‑8601, and several common month/day/year styles.
 - Time format options include 12‑hour and 24‑hour variants.
 
-**Game logging style (User-Guide#history)**
+**Game logging style (History)**
 Controls how game and board‑game activity appears in History:
 - **Sessions:** one entry per play session (exact history).
 - **Repeats:** spreads total time/plays across the date range.
-See [History](User-Guide#history) for how these views render.
+See [History](2-User-Guide#history) for how these views render.
 
 **Statistics default range**
 There isn’t a separate toggle here. Your default range updates automatically whenever you pick a **predefined** range on the Statistics page (e.g., “Last 12 Months”, “All Time”).
-See [Statistics](User-Guide#statistics) for range picker behavior.
+See [Statistics](2-User-Guide#statistics) for range picker behavior.
 
 **Mobile layout + quick season update**
 - **Mobile Grid Layout:** compact (3 columns) vs comfortable (2 columns).
@@ -340,9 +340,9 @@ Under **Automation → Library Management** you can add rules that automatically
 **Home page & progress toggles**
 - **Show Planned Items on Home:** disabled / combined / separated.
 - **Book/Comic/Manga Progress Format:** percentage vs pages/issues/chapters.
-For list behavior and sorting, see [Home and Media Lists](User-Guide#home-and-media-lists).
+For list behavior and sorting, see [Home and Media Lists](2-User-Guide#home-and-media-lists).
 
 **See also**
-- [History](User-Guide#history)
-- [Statistics](User-Guide#statistics)
-- [Search and Add](User-Guide#search-and-add)
+- [History](2-User-Guide#history)
+- [Statistics](2-User-Guide#statistics)
+- [Search and Add](2-User-Guide#search-and-add)

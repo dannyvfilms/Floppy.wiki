@@ -1,6 +1,6 @@
 # Yamtrack Wiki (Release Fork)
 
-Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts. This fork focuses on daily usability: faster navigation on large libraries, a stronger mobile experience, richer [History](User-Guide#history) and [Statistics](User-Guide#statistics) views, and more integrations for imports and playback tracking.
+Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts. This fork focuses on daily usability: faster navigation on large libraries, a stronger mobile experience, richer [History](2-User-Guide#history) and [Statistics](2-User-Guide#statistics) views, and more integrations for imports and playback tracking.
 
 ## What's new in this release
 - Music and podcast tracking with dedicated detail pages, stats, and import/scrobble pipelines.
@@ -11,13 +11,13 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - Expanded integrations: Plex, Pocket Casts, Last.fm, Jellyseerr, Jellyfin, Emby, plus Trakt/Simkl/AniList/Steam imports.
 
 ## Quick links
-- [Getting Started](Start-Here#getting-started)
+- [Getting Started](1-Start-Here#getting-started)
 - [Integrations Overview](Integrations-Overview)
 - [Import Overview](Media-Import-Overview)
-- [History](User-Guide#history)
-- [Statistics](User-Guide#statistics)
-- [Home and Media Lists](User-Guide#home-and-media-lists)
-- [Media Details and Tracking](User-Guide#media-details-and-tracking)
+- [History](2-User-Guide#history)
+- [Statistics](2-User-Guide#statistics)
+- [Home and Media Lists](2-User-Guide#home-and-media-lists)
+- [Media Details and Tracking](2-User-Guide#media-details-and-tracking)
 - [Collection](Collection)
 - [Troubleshooting](Troubleshooting)
 

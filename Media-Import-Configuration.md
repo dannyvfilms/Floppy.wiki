@@ -99,7 +99,7 @@ Use this format to bulk-import media into YamTrack. Every row represents a singl
 | progress         | No        | 10                                                      | Numeric progress (e.g., chapters, pages, minutes). Ignored for tv and season because progress is tracked with episode rows. |
 
 ## See also
-- [Search and Add](User-Guide#search-and-add)
-- [Getting Started](Start-Here#getting-started)
+- [Search and Add](2-User-Guide#search-and-add)
+- [Getting Started](1-Start-Here#getting-started)
 - [Environment Variables](Environment-Variables)
 

@@ -67,5 +67,5 @@ Here, you can view and edit data. For example, to edit an item image:
 3. In the item detail view, you can update the image URL in the corresponding field.
 
 ## See also
-- [Getting Started](Start-Here#getting-started)
+- [Getting Started](1-Start-Here#getting-started)
 - [Environment Variables](Environment-Variables)
