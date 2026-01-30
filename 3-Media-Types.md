@@ -79,6 +79,11 @@ TV shows are episode-based media. Tracking is centered on episodes and seasons, 
 - Shows, seasons, and episodes are keyed off TMDB IDs; seasons are nested under their parent show.
 - Anime series can be tracked here via TMDB if you prefer TV-style metadata.
 
+**Season media type (optional)**
+- Seasons are treated as a sub-view of a TV show, not a separate library you must enable.
+- You can view season detail pages from a TV show even if the Season media type is disabled in the sidebar.
+- Enabling Season adds it to the sidebar/search and list views for people who want to browse seasons directly.
+
 **Tracking model**
 - Episodes are the unit of progress; marking an episode watched creates History entries.
 - Show-level status reflects your overall progress (Planning, In progress, Completed, Paused, Dropped).
