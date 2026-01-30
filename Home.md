@@ -12,6 +12,7 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - [Getting Started](1.-Start-Here#getting-started)
 - [Integrations Overview](4.-Integrations#integrations-overview)
 - [Import Overview](4.-Integrations#import-overview)
+- [Media Types](3.-Media-Types#supported-media-types-at-a-glance)
 - [History](2.-User-Guide#history)
 - [Statistics](2.-User-Guide#statistics)
 - [Home and Media Lists](2.-User-Guide#home-and-media-lists)
