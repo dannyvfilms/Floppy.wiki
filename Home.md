@@ -18,7 +18,9 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - [Statistics](2.-User-Guide#statistics)
 - [Home and Media Lists](2.-User-Guide#home-and-media-lists)
 - [Media Details and Tracking](2.-User-Guide#media-details-and-tracking)
+- [Lists](5.-Lists#lists-overview)
 - [Collection](Collection)
+- [Admin and Operations](6.-Admin-and-Operations#admin-guide)
 - [Troubleshooting](Troubleshooting)
 
 ## How this wiki is organized
@@ -30,7 +32,4 @@ If a link is missing, the page is queued in the reorg plan and will appear as th
 You can see the running version and commit hash in Yamtrack under Settings -> About. Public pages may also show the fork owner in the footer when configured. The version uses `COMMIT_SHA` when present.
 
 ## Existing pages (legacy until reorg)
-- [Admin Page](Admin-Page)
-- [Environment Variables](Environment-Variables)
-- [Media Import Configuration](Media-Import-Configuration)
-- [Social Authentication in Yamtrack](Social-Authentication-in-Yamtrack)
+- Legacy pages for admin and configuration have been merged into [Admin and Operations](6.-Admin-and-Operations#admin-guide).
