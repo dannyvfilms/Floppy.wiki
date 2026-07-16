@@ -7,6 +7,7 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - Rebuilt History and Statistics with background caching, range presets, and richer charts.
 - UI and preferences upgrades: mobile layout options, sort direction toggles, time-left sorting, and new settings navigation.
 - Expanded integrations: Plex, Pocket Casts, Last.fm, Jellyseerr, Jellyfin, Emby, plus Trakt/Simkl/AniList/Steam imports.
+- A REST API (`/api/v1/`) and MCP server for scripting and AI-agent access to your library.
 
 # Quick links
 - [Getting Started](1.-Start-Here#getting-started)
@@ -20,6 +21,7 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - [Lists](5.-Lists#lists-overview)
 - [Collection](Collection)
 - [Admin and Operations](6.-Admin-and-Operations#admin-guide)
+- [API and MCP Server](7.-API-and-MCP-Server)
 - [Troubleshooting](Troubleshooting)
 
 # How this wiki is organized
