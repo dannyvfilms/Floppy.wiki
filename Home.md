@@ -1,4 +1,4 @@
-Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts. This fork focuses on daily usability: faster navigation on large libraries, a stronger mobile experience, richer [History](2.-User-Guide#history) and [Statistics](2.-User-Guide#statistics) views, and more integrations for imports and playback tracking.
+Floppy is a self-hosted media tracker for movies, TV, anime, manga, books, comics, games, board games, music, and podcasts — built for people who want the workflows Trakt used to cover well. It focuses on daily usability: fast navigation on large libraries, a strong mobile experience, rich [History](2.-User-Guide#history) and [Statistics](2.-User-Guide#statistics) views, and deep integrations for imports and playback tracking.
 
 # What's new in this release
 - Music and podcast tracking with dedicated detail pages, stats, and import/scrobble pipelines.
@@ -19,15 +19,16 @@ Yamtrack is a self-hosted media tracker for movies, TV, anime, manga, books, com
 - [Home and Media Lists](2.-User-Guide#home-and-media-lists)
 - [Media Details and Tracking](2.-User-Guide#media-details-and-tracking)
 - [Lists](5.-Lists#lists-overview)
-- [Collection](Collection)
 - [Admin and Operations](6.-Admin-and-Operations#admin-guide)
 - [API and MCP Server](7.-API-and-MCP-Server)
-- [Troubleshooting](Troubleshooting)
 
 # How this wiki is organized
-Start here -> Use it -> Connect stuff -> Run it -> Fix it -> Deep reference.
+Start here -> Use it -> Connect stuff -> Run it -> Deep reference.
 
 If a link is missing, the page is queued in the reorg plan and will appear as the wiki is filled out.
 
+# Coming from Yamtrack
+Floppy began as a fork of [Yamtrack](https://github.com/FuzzyGrim/Yamtrack) and has diverged substantially since. Migration is one CSV away: Yamtrack exports import directly via [CSV Import](6.-Admin-and-Operations#csv-import-floppy--yamtrack-format). Existing containers keep working after the rename — the legacy `/yamtrack/db` mount path still resolves inside the image, and pre-rename `YAMTRACK_*` environment variables are still read. Update your image path to `ghcr.io/dannyvfilms/floppy` when convenient.
+
 # Version and fork info
-You can see the running version and commit hash in Yamtrack under Settings -> About. Public pages may also show the fork owner in the footer when configured. The version uses `COMMIT_SHA` when present.
+You can see the running version and commit hash in Floppy under Settings -> About. Public pages may also show the fork owner in the footer when configured. The version uses `COMMIT_SHA` when present.
