@@ -6,7 +6,7 @@ Floppy is a self-hosted media tracker for movies, TV, anime, manga, books, comic
 - A Collection system with physical/format metadata (resolution, HDR, audio, bitrate) and server metadata sync.
 - Rebuilt History and Statistics with background caching, range presets, and richer charts.
 - UI and preferences upgrades: mobile layout options, sort direction toggles, time-left sorting, and new settings navigation.
-- Expanded integrations: Plex, Pocket Casts, Last.fm, Jellyseerr, Jellyfin, Emby, plus Trakt/Simkl/AniList/Steam imports.
+- Expanded integrations: Plex, Pocket Casts, Last.fm, Seerr, Jellyfin, Emby, plus Trakt/Simkl/AniList/Steam imports.
 - A REST API (`/api/v1/`) and MCP server for scripting and AI-agent access to your library.
 
 # Quick links
