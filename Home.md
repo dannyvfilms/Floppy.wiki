@@ -10,7 +10,8 @@ Floppy is a self-hosted media tracker for movies, TV, anime, manga, books, comic
 - A REST API (`/api/v1/`) and MCP server for scripting and AI-agent access to your library.
 
 # Quick links
-- [Getting Started](1.-Start-Here#getting-started)
+- [Getting Started](1.-Start-Here#getting-started) — install on Windows, macOS, Linux, or a NAS
+- [Features](Features) — everything Floppy does
 - [Integrations Overview](4.-Integrations#integrations-overview)
 - [Import Overview](4.-Integrations#import-overview)
 - [Media Types](3.-Media-Types#supported-media-types-at-a-glance)
@@ -32,3 +33,6 @@ Floppy began as a fork of [Yamtrack](https://github.com/FuzzyGrim/Yamtrack) and 
 
 # Version and fork info
 You can see the running version and commit hash in Floppy under Settings -> About. Public pages may also show the fork owner in the footer when configured. The version uses `COMMIT_SHA` when present.
+
+# Supporting Floppy
+Floppy is free and open source, with no paid features. If it has earned a place in your routine, [sponsoring on GitHub](https://github.com/sponsors/dannyvfilms?metadata_source=wiki) helps it keep improving for everyone.
