@@ -10,6 +10,8 @@ Floppy is a self-hosted media tracker for movies, TV, anime, manga, books, comic
 - A REST API (`/api/v1/`) and MCP server for scripting and AI-agent access to your library.
 
 # Quick links
+
+- **[Mobile App Development](Mobile-App-Development)** — help build Floppy for iOS and Android, with Expo Go, simulator setup, and contributor guidance.
 - [Getting Started](1.-Start-Here#getting-started) — install on Windows, macOS, Linux, or a NAS
 - [Features](Features) — everything Floppy does
 - [Integrations Overview](4.-Integrations#integrations-overview)
