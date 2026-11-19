@@ -41,19 +41,19 @@ Open a terminal and run:
 
 ```bash
 git clone https://github.com/dannyvfilms/Floppy.git
-cd Floppy/native-proof
+cd Floppy/expo
 npm ci
 ```
 
 This downloads Floppy and installs the dependencies for the native development project.
 
-The `native-proof` name comes from the project's original proof of concept. It's now the working location for Floppy's native development.
+The Expo app lives in the `expo` directory. Older clones and branches call this directory `native-proof`; it's the same project.
 
 You don't need to create a new Expo project. Everything required for Floppy's existing project is already in the repository.
 
 ### 3. Start Expo
 
-From the `native-proof` directory, run:
+From the `expo` directory, run:
 
 ```bash
 npx expo start --lan
@@ -127,7 +127,7 @@ Floppy uses a Django backend with an incrementally modernized React interface. I
 
 The main areas you'll encounter are:
 
-- `native-proof/` — Expo application, screens, navigation, native adapters, and mobile transport.
+- `expo/` — Expo application, screens, navigation, native adapters, and mobile transport.
 - `frontend/` — Shared React and React Native presentation components, along with browser-specific adapters.
 - `src/` — Django backend, APIs, permissions, business logic, and the existing web application.
 
@@ -142,6 +142,14 @@ The backend remains authoritative for user data, authentication, permissions, an
 Floppy maintains a register of its UI migration progress, including components that are fully migrated, partially implemented, or still using legacy interfaces.
 
 Start with the [UI component register](https://github.com/dannyvfilms/Floppy/blob/latest/docs/ui/component-register.md) to identify work. The [source map](https://github.com/dannyvfilms/Floppy/blob/latest/docs/ui/source-map.md) identifies related files, while the [architecture registry](https://github.com/dannyvfilms/Floppy/blob/latest/docs/ui/architecture-registry.json) tracks platform-specific verification.
+
+To see progress per screen and per component, run the Expo build dashboard from the repository root:
+
+```bash
+python3 scripts/expo_dashboard.py --serve
+```
+
+It opens at `http://127.0.0.1:8765` and reads the `latest` branch, so it stays current as changes land. Each screen has three bars: how much of it is React Native, how much is shared with the web build versus code only the Expo app uses, and how much the project owner has personally reviewed and signed off. Click a screen to list its components, where unique code that might duplicate a shared component is easy to spot. [How to read the dashboard](https://github.com/dannyvfilms/Floppy/blob/latest/docs/ui/expo-dashboard.md) explains the bars and how a sign-off is recorded. Only the owner records sign-offs; if you've verified a component, put the evidence in your pull request.
 
 You can also browse [open GitHub issues](https://github.com/dannyvfilms/Floppy/issues) for bugs, enhancements, and existing discussions.
 
@@ -168,7 +176,7 @@ npm run check:ui-architecture
 python3 scripts/check_ui_docs.py
 ```
 
-For native transport tests, run this from `native-proof/`:
+For native transport tests, run this from `expo/`:
 
 ```bash
 npm run test:transport
